@@ -6,8 +6,8 @@ I’m a full-stack developer based in Pakistan. I build desktop software for pha
 
 - **MediDistro 2.0** — Windows pharmacy software for billing, purchasing, batch inventory, and accounting across multiple PCs. [Request a demo](mailto:usamanvd@gmail.com?subject=MediDistro%202.0%20demo)
 - **Weather 2.0** — A native Android weather app with animated skies, a 10-day forecast, radar, and home-screen widgets.
-- **Viperfall** — An Android helicopter combat game built with Godot 4.
-- **MotoPulse** — A Flutter app for riders to track fuel economy, maintenance, and expenses.
+- **Rotor Reign** — An Android helicopter combat game built with Godot 4.
+- **RideTally** — A Flutter app for motorcyclists to track fuel economy, maintenance, and expenses.
 
 ## Contact
 
