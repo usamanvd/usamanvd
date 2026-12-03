@@ -1,50 +1,25 @@
-<h1 align="center">Usama Bin Naveed</h1>
-<p align="center"><b>Full-stack & cross-platform developer</b><br/>
-Business software · Android & Flutter apps · Godot games</p>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/static/hero.svg"><img src="cards/hero.svg" width="920" alt="Usama Bin Naveed. Full-stack developer building desktop systems and mobile apps."></picture>
 
 <p align="center">
-  <a href="mailto:usamanvd@gmail.com"><img src="https://img.shields.io/badge/Email-usamanvd%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://x.com/usamanvd"><img src="https://img.shields.io/badge/X-@usamanvd-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <img src="https://img.shields.io/badge/Based%20in-Pakistan-01411C?style=for-the-badge" alt="Pakistan"/>
+  <a href="mailto:usamanvd@gmail.com?subject=MediDistro%202.0%20demo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/static/demo.svg"><img src="cards/demo.svg" width="32.5%" alt="Request a MediDistro 2.0 demo"></picture></a>
+  <a href="#github-activity"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/static/activity-link.svg"><img src="cards/activity-link.svg" width="32.5%" alt="View GitHub activity"></picture></a>
+  <a href="mailto:usamanvd@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/static/contact.svg"><img src="cards/contact.svg" width="32.5%" alt="Email Usama about projects and collaborations"></picture></a>
 </p>
 
----
+## Selected work
 
-### About me
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/static/medidistro.svg"><img src="cards/medidistro.svg" width="920" alt="MediDistro 2.0. Multi-PC Windows software for pharmacy sales, purchasing, batch inventory, accounting, and reporting."></picture>
 
-I build production-ready software end to end, from Windows business systems running on SQL Server to native Android apps and mobile games. I care about clean UX, reliable deployments and software that real businesses depend on every day.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/static/weather.svg"><img src="cards/weather.svg" width="920" alt="Weather 2.0. Native Android weather app with animated skies, forecasts, radar, and home-screen widgets."></picture>
 
-### What I build
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/static/viperfall.svg"><img src="cards/viperfall.svg" width="920" alt="Viperfall. Helicopter combat for Android, built with Godot 4."></picture>
 
-- **Business & desktop software:** multi-PC pharmacy and inventory systems with sales, purchases, accounting, reporting and licensing
-- **Mobile apps:** native Android (Java) and cross-platform Flutter apps with Material You design
-- **Games:** Android action games built with Godot 4
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/static/motopulse.svg"><img src="cards/motopulse.svg" width="920" alt="MotoPulse. Flutter app for fuel economy, maintenance reminders, and rider expenses."></picture>
 
-### Tech stack
+**Based in Pakistan.** Selected projects are available for a walkthrough. [Email me](mailto:usamanvd@gmail.com) · [@usamanvd on X](https://x.com/usamanvd)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## GitHub activity
 
-### Featured work
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/static/activity.svg"><img src="cards/activity.svg" width="920" alt="Monthly GitHub contribution totals, current streak, active days, and busiest day."></picture>
 
-| Project | What it is | Stack |
-|---|---|---|
-| **MediDistro 2.0** | Windows pharmacy management with sales, purchases, returns, batch inventory, accounting and reports. One server PC shares data with client PCs over a private network. | JavaScript · C# · SQL Server 2025 |
-| **MotoPulse** | Motorcycle fuel-mileage tracker with maintenance reminders and a Khaata expense ledger, designed in Material You. | Flutter · Dart |
-| **Weather 2.0** | Native Android weather app under 150 KB with zero dependencies, animated skies, a 10-day forecast, radar and home-screen widgets. | Java · Android SDK |
-| **Viperfall** | Helicopter Assault, an Android helicopter combat game. | Godot 4 · GDScript |
-
-> Some projects are commercial or in active development and are kept private. Contact me for a demo or walkthrough.
-
-### Let's work together
-
-I'm open to new projects and collaborations. The fastest way to reach me is **[usamanvd@gmail.com](mailto:usamanvd@gmail.com)**.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/static/calendar.svg"><img src="cards/calendar.svg" width="920" alt="GitHub contribution calendar. Darker tiles indicate fewer contributions."></picture>
