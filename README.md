@@ -1,6 +1,6 @@
 # Hey, I’m Usama 👋
 
-I’m a developer from Pakistan. I like figuring out how things work, especially when they worked yesterday.
+I’m Usama. I build things, fix bugs, and occasionally introduce new ones.
 
 ## Projects
 
