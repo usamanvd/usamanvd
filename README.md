@@ -1,6 +1,6 @@
 # Hey, I’m Usama 👋
 
-I’m Usama. I build things, fix bugs, and occasionally introduce new ones.
+I build things, fix bugs, and occasionally introduce new ones.
 
 ## Projects
 
